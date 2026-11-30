@@ -21,11 +21,17 @@
         <aws-java-sdk.version>2.54.20</aws-java-sdk.version>
         <s3.encryption.client.version>4.0.0</s3.encryption.client.version>
         <bouncy.castle.version>1.78.1</bouncy.castle.version>
+        <commons-codec.version>1.23.0</commons-codec.version>
         <skip.packages>false</skip.packages>
     </properties>
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>commons-codec</groupId>
+                <artifactId>commons-codec</artifactId>
+                <version>${commons-codec.version}</version>
+            </dependency>
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
                 <artifactId>bom</artifactId>
